@@ -1,0 +1,19 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: Adam Lumsden
+    email: adam.lumsden@owasp.org
+level: 2
+name: OWASP Secure API Gateway Blueprint
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-secure-api-gateway-blueprint
+    url: https://github.com/OWASP/www-project-secure-api-gateway-blueprint
+    description: OWASP Foundation web repository
+tags:
+  - example-tag
+  - custom-tag-1
+  - custom-tag-2
+type: documentation
+website: https://owasp.org/www-project-secure-api-gateway-blueprint
